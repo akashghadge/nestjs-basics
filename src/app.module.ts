@@ -1,12 +1,12 @@
 import { Module } from '@nestjs/common';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
-import { AshModule } from './ash/ash.module';
+import { UserModule } from './ash/user.module';
 import { TempModule } from './temp/temp.module';
 
 @Module({
-  imports: [AshModule, TempModule],
+  imports: [UserModule, TempModule],
   controllers: [AppController],
   providers: [AppService],
 })
-export class AppModule {}
+export class AppModule { }
