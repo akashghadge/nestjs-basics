@@ -23,7 +23,7 @@
 
 ## Description
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+A learning project where I'm exploring and understanding the [Nest](https://github.com/nestjs/nest) framework. This project demonstrates core NestJS concepts including controllers, services, modules, DTOs, and guards while building a simple user and Pokemon management API.
 
 ## Project setup
 
